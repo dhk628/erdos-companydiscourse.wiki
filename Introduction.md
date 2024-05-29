@@ -1,3 +1,3 @@
-# NLP Methodology: GTE Sentence Transformer
+## NLP Methodology: GTE Sentence Transformer
 
-# ML Methodology: Logistic Regression, kNN, XGBoost, and FNN
+## ML Methodology: Logistic Regression, kNN, XGBoost, and FNN
