@@ -1,6 +1,6 @@
-# Random Under-sampler
+# Random Under-Sampler
 
-# Random Over-sampler
+# Random Over-Sampler
 
 # Principal Component Analysis
 
