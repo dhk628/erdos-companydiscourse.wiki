@@ -2,10 +2,10 @@
 * [Introduction](Introduction)
 * [Logistic Regression](Logistic-Regression)
   * [Random Under-Sampler](Logistic-Regression#random-under-sampler)
-  * [Random Over-Sampler](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#random-over-sampler)
-  * [Principal Component Analysis](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#principal-component-analysis)
-  * [Other Balancing Methods](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#random-under-sampler)
-* [K-Nearest Neighbors](https://github.com/dhk628/erdos-companydiscourse/wiki/K%E2%80%90Nearest-Neighbors)
-* [SVC](https://github.com/dhk628/erdos-companydiscourse/wiki/Support-Vector-Classifier)
+  * [Random Over-Sampler](Logistic-Regression#random-over-sampler)
+  * [Principal Component Analysis](Logistic-Regression#principal-component-analysis)
+  * [Other Balancing Methods](Logistic-Regression#random-under-sampler)
+* [K-Nearest Neighbors](K%E2%80%90Nearest-Neighbors)
+* [SVC](Support-Vector-Classifier)
 
 
