@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home][Home]
+* [Home](Home)
 * [Introduction](Introduction)
 * [Logistic Regression](Logistic-Regression)
   * [Random Under-Sampler](Logistic-Regression#random-under-sampler)
