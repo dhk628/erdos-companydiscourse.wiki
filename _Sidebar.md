@@ -8,5 +8,6 @@
   * [Other Balancing Methods](Logistic-Regression#random-under-sampler)
 * [K-Nearest Neighbors](K%E2%80%90Nearest-Neighbors)
 * [Support Vector Classifier](Support-Vector-Classifier)
-
+* [XGBoost](XGBoost)
+* [Feedforward Neural Network](Feedforward-Neural-Network)
 
