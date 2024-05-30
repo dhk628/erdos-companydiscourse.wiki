@@ -1,5 +1,5 @@
 # Table of Contents
-* [Introduction](Introduction.md)
+* [[Introduction|Introduction.md]]
 * [Logistic Regression](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression)
   * [Random Under-Sampler](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#random-under-sampler)
   * [Random Over-Sampler](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#random-over-sampler)
