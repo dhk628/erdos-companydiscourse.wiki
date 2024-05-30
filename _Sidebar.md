@@ -1,6 +1,6 @@
 # Table of Contents
 * [Introduction](Introduction)
-* [Logistic Regression](Logistic Regression)
+* [Logistic Regression](Logistic-Regression)
   * [Random Under-Sampler](Logistic-Regression#random-under-sampler)
   * [Random Over-Sampler](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#random-over-sampler)
   * [Principal Component Analysis](https://github.com/dhk628/erdos-companydiscourse/wiki/Logistic-Regression#principal-component-analysis)
